@@ -1,0 +1,9 @@
+|Name|Type|Expiration|Sample|
+|---|----|----|---|
+|booking_view_day|int|Session||
+|booking_view_month|int|Session||
+|booking_view_type|string|Session|week|
+|booking_view_year|int|Session||
+|last_used|str|Session|2022-11-29T19:37:35.310Z|
+|session|str|Session|.eJwd...GFBtg|
+|test_cookie|str|Session|cookie|
