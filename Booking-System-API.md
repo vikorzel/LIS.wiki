@@ -329,9 +329,11 @@ Booking
 ### POST /sessions
 #### Request
 ```json
+{
     "groupname": "GROUP",
     "password": "LOGIN",
     "username": "PASSWORD"
+}
 ```
 #### Response
 ```
