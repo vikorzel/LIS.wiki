@@ -220,6 +220,12 @@ Error {
     "error": "Forbiden"
 }
 
+Login {
+   "groupname": "test",
+   "password": "test",
+   "username": "test"
+}
+
 ```
 
 ## Endpoints
@@ -318,4 +324,16 @@ BookingRequest
 #### Response
 ```
 Booking
+```
+
+### POST /sessions
+#### Request
+```json
+    "groupname": "GROUP",
+    "password": "LOGIN",
+    "username": "PASSWORD"
+```
+#### Response
+```
+Session | Error
 ```
