@@ -93,7 +93,7 @@ BookingRequest {
     bool ical
 }
 
-BookingTimeSlot{
+BookingTimeSlotRequest{
   int time_slot_id
   string booking_date
 }
@@ -115,7 +115,7 @@ BookingRequest ||--|| Resource: resource_id
 BookingRequest ||--|| TimeSlot: booked_time_slot_id
 BookingRequest ||--|| User: booked_by_user_id
 BookingRequest ||--|{ Resource: secondary_resource_ids
-BookingTimeSlot ||--|| TimeSlot: time_slot_id
+BookingTimeSlotRequest||--|| TimeSlot: time_slot_id
 ```
 
 ### Examples
@@ -210,7 +210,7 @@ BookingRequest{
     "ical":false
 }
 
-BookingTimeSlot{
+BookingTimeSlotRequest{
   "time_slot_id": 759170,
   "booking_date": "2022-12-03"
 }
